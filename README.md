@@ -15,7 +15,6 @@
 ## 🚀 About Me
 
 - 🎓 Final year **B.E. Information Technology** student at DMCE, Airoli, Navi Mumbai (2023–2027)
-- 🏗️ Building a **live ERP system** for a real architecture firm — not just a portfolio project
 - 🏆 Hackathon builder — **Mumbai Hacks 2025** with CreditBuilder (fintech for India's unbanked)
 - 💼 Seeking **Software Developer / Full-Stack Developer** roles
 - 📍 Navi Mumbai, India
