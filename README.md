@@ -14,12 +14,14 @@
 
 ## 🚀 About Me
 
-- 🎓 **B.E. in Information Technology**, Datta Meghe College of Engineering, Airoli, Navi Mumbai (2023–2027 Expected)
-- 💻 Strong foundations in **Java, SQL, database management, and full-stack web development**
-- 🏗️ Experienced in building enterprise web applications using **React.js, Supabase, PostgreSQL, and REST APIs**
-- 🌱 Passionate about problem-solving, data-driven solutions, and modern software technologies
-- 💼 Seeking a **Graduate Engineer Trainee** opportunity in a collaborative engineering environment
-- 📍 Navi Mumbai, India
+| | |
+|---|---|
+| 🎓 | **B.E. in Information Technology**, Datta Meghe College of Engineering, Airoli, Navi Mumbai (2023–2027 Expected) |
+| 💻 | Strong foundations in **Java, SQL, database management, and full-stack web development** |
+| 🏗️ | Experienced in building enterprise web applications using **React.js, Supabase, PostgreSQL, and REST APIs** |
+| 🌱 | Passionate about problem-solving, data-driven solutions, and modern software technologies |
+| 💼 | Seeking a **Graduate Engineer Trainee** opportunity in a collaborative engineering environment |
+| 📍 | Navi Mumbai, India |
 
 ---
 
@@ -80,9 +82,11 @@
 
 ## 🏆 Certifications & Achievements
 
-- 🤖 **Android Developer Virtual Internship** — AICTE & Eduskills (Supported by Google) — Apr–Jun 2025
-- 💼 **Developer & Technology Job Simulation** — Accenture & Forage — Jan 2025
-- 🌐 **Full Stack Web Development** — Apna College — 2025
+| Certification | Issued By | Date |
+|---|---|---|
+| 🤖 **Android Developer Virtual Internship** | AICTE & Eduskills (Supported by Google) | Apr–Jun 2025 |
+| 💼 **Developer & Technology Job Simulation** | Accenture & Forage | Jan 2025 |
+| 🌐 **Full Stack Web Development** | Apna College | 2025 |
 
 ---
 
@@ -90,8 +94,9 @@
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AkashK-019&show_icons=true&theme=default&hide_border=true&title_color=0077B5&icon_color=0077B5&bg_color=ffffff)](https://github.com/AkashK-019)
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=AkashK-019&theme=minimal&hide_border=true&color=0077B5&line=0077B5&point=0077B5)](https://github.com/AkashK-019)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AkashK-019&show_icons=true&theme=default&hide_border=true&title_color=0077B5&icon_color=0077B5&text_color=333333&bg_color=ffffff)](https://github.com/AkashK-019)
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=AkashK-019&theme=minimal&hide_border=true&color=0077B5&line=0077B5&point=0077B5&area_color=0077B5)](https://github.com/AkashK-019)
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=AkashK-019&theme=default&hide_border=true&background=FFFFFF&ring=0077B5&fire=0077B5&currStreakLabel=0077B5)](https://github.com/AkashK-019)
 
 </div>
 
