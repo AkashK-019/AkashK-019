@@ -69,7 +69,7 @@
 
 ### 🌿 GreenSpire Solutions — Business Website
 `HTML5` `CSS3` `JavaScript` `Netlify` `Git` `GitHub` `SEO`
-🔗 [Live Website](https://greenspiresolutions.netlify.app)
+🔗 [Live Website](https://greenspiresolutions.co.in/)
 - Responsive business website for a landscaping company with modern UI, contact forms, Google Maps integration, and mobile-first design.
 - Optimized for performance and SEO with structured data (Schema.org), Open Graph metadata, sitemap configuration, and image optimization; deployed on Netlify with Git-based version control.
 
